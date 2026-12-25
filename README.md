@@ -25,3 +25,11 @@
 3. 本機測試：`cd dist && python3 -m http.server`，開 http://localhost:8000（不能直接雙擊 index.html，瀏覽器不允許 `file://` 載入 ES module）。
 
 影片渲染頁已改名為 `render.html`（`tools/render-video.mjs` 使用）。
+
+## 聯絡與授權 Contact & Licensing
+
+如有專案洽詢、合作或授權需求，請來信：
+
+For project inquiries, collaborations, or licensing requests, please contact me at:
+
+**lordoftheflies1988@gmail.com**（創作信箱 / creative inbox）
